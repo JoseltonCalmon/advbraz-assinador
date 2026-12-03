@@ -79,6 +79,9 @@ direto ao provedor.
 
 ## Versões
 
+- **1.7.0**: a entrada no PJe pelo certificado deixa de depender do PJeOffice: o
+  programa faz o papel dele no login, e o PIN é pedido no computador em que você
+  clicou em Protocolar. A assinatura de documentos no PJe continua pelo PJeOffice.
 - **1.6.0**: no Mac, assina com o certificado A3 (o envio direto, o .p7s do Projudi do
   TJGO e os pedidos que vêm de outro computador). No Windows nada muda.
 - **1.5.0**: o código do autenticador, o código por e-mail e a assinatura do .p7s vão
