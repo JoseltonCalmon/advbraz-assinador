@@ -2,8 +2,8 @@
 
 O programa que o **BrazLex** e o **Protocolar IA** instalam no seu computador, Windows ou Mac.
 Ele assina as petições com o seu certificado digital A3 (token, cartão ou nuvem): a chave do
-certificado nunca sai do seu computador, então a assinatura acontece nele. No computador que
-você escolher nas Configurações, ele também protocola as petições que você manda pelo site.
+certificado nunca sai do seu computador, então a assinatura acontece nele. Ele também protocola
+as petições: cada computador ligado à conta protocola o que você manda dele pelo site.
 
 ## Baixar
 
@@ -44,6 +44,13 @@ O Terminal abre e o programa se instala sozinho, sem senha de administrador, em
 escondido. Deixe aberto o aplicativo do seu certificado (o desktopID, no certificado em
 nuvem da Certisign): é ele que pede o PIN quando o programa assina.
 
+## PJe: deixe o PJeOffice aberto
+
+Nos tribunais do PJe, a entrada e a assinatura das petições são feitas pelo PJeOffice.
+Instale o PJeOffice pelo link oficial que aparece no cartão "Computador que protocola", nas
+Configurações do site, e deixe-o aberto enquanto protocola. Nos
+outros sistemas (eproc, Projudi e envio direto), quem assina é este programa.
+
 ## O que ele faz e o que não faz
 
 - Só atende o BrazLex e o Protocolar IA: pedido de qualquer outro site é recusado.
@@ -79,6 +86,30 @@ direto ao provedor.
 
 ## Versões
 
+- **1.9.6**: no cumprimento de sentença em autos apartados (TJRS), o endereço do réu que
+  não está na petição também vem da petição inicial do processo de origem.
+- **1.9.5**: o programa volta a ler o texto dos PDFs (o endereço da inicial do processo de
+  origem e os dados das partes no eproc), que deixou de funcionar na 1.9.0.
+- **1.9.4**: no cumprimento de sentença em autos apartados (TJRS), o endereço do autor que
+  não está na petição vem da petição inicial do processo de origem.
+- **1.9.3**: no cumprimento em autos apartados (TJRS), repete os assuntos do processo de
+  origem, lidos na capa dele.
+- **1.9.2**: no eproc do TJRS, o valor da causa do processo de origem é lido no quadro
+  "Informações Adicionais" da capa.
+- **1.9.1**: cumprimento de sentença em autos apartados no eproc do TJRS: a petição vai
+  como processo novo, ligada ao processo de origem, com o valor da causa dele quando a
+  petição não traz.
+- **1.9.0**: o código do programa passa a ser protegido contra cópia, e a ligação do
+  computador à conta fica guardada pelo próprio Windows ou Mac. Sem mudança no uso.
+- **1.8.4**: no PJe, a entrada e a assinatura voltam a ser feitas pelo PJeOffice (deixe-o
+  aberto). Fora do PJe nada muda.
+- **1.8.3**: a juntada no PJe confere os autos mesmo quando a assinatura é pelo plantão (TJPA).
+- **1.8.2**: juntada no PJe fora do expediente: assina pelo botão de plantão, sem escolher
+  juiz de plantão.
+- **1.8.1**: no Mac, o navegador da automação trabalha oculto e não toma mais a frente da
+  tela; só aparece quando precisa de você.
+- **1.8.0**: a assinatura da petição no PJe passa a ser feita pelo programa (voltou ao
+  PJeOffice na 1.8.4).
 - **1.7.0**: a entrada no PJe pelo certificado deixa de depender do PJeOffice: o
   programa faz o papel dele no login, e o PIN é pedido no computador em que você
   clicou em Protocolar. A assinatura de documentos no PJe continua pelo PJeOffice.
