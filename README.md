@@ -86,6 +86,38 @@ direto ao provedor.
 
 ## Versões
 
+- **1.9.24**: protocolos de tribunais diferentes vão ao mesmo tempo (até 3; todo PJe numa
+  fila só, por causa do PJeOffice); no mesmo tribunal, um por vez, na ordem. Traz também a
+  mudança da 1.9.23, que não saiu à parte.
+- **1.9.23**: na inicial pelo eproc do TJSP, o foro da Capital sai do endereço de quem fixa
+  a competência, pela consulta de competência territorial do TJSP.
+- **1.9.22**: no TJMG, a intermediária de processo que nasceu no PJe vai ao PJe e, se ele já
+  migrou, segue ao eproc na mesma rodada.
+- **1.9.21**: no PJe, o assunto complementar que não aparece nem depois do principal fica de
+  fora e o envio segue.
+- **1.9.20**: no PJe, o assunto que a busca não acha é procurado de novo depois dos outros
+  (o complementar só aparece depois do principal).
+- **1.9.19**: na inicial pelo eproc do TJRS, o foro de Porto Alegre sai do endereço, pela
+  consulta de foro competente do TJRS.
+- **1.9.18**: no Mac, a assinatura espera o PIN quando o aplicativo do certificado responde
+  "Password request timed out (código -6)" com a janela aberta.
+- **1.9.17**: o endereço com "município sede da Comarca de ..." é lido com a cidade certa.
+- **1.9.16**: no eproc do TJSP, o assunto é escolhido certo na árvore, também com
+  complemento entre parênteses.
+- **1.9.15**: inicial e intermediária pelo eproc do TJSP (cível e juizado).
+- **1.9.14**: no PJe, a janela "Prima Facie - Validação de Integridade" depois do
+  "Protocolar" é lida e o protocolo segue quando nada o impede.
+- **1.9.13**: no PJe do TJPB do interior, a competência cível do art. 164 é escolhida.
+- **1.9.12** e **1.9.10**: no PJe, o nome que a Receita dá com uma letra de diferença é a
+  mesma pessoa e é achado no polo e nas caixas do advogado.
+- **1.9.11**: no PJe, o CEP geral da cidade é escolhido quando a rua não está na lista; no
+  Mac, as capturas da tela saem sem trazer o Chrome à frente.
+- **1.9.9**: no PJe do TJPB, a prioridade de mais de 80 anos; no PROJUDI, o erro de tipo de
+  arquivo diz qual arquivo foi.
+- **1.9.8**: no PJe, a lista de sugestões do CEP que fecha antes do clique é aberta de novo.
+- **1.9.7**: no PJe, a senha do PJeOffice fechada ou recusada não deixa mais o lote parado;
+  no PROJUDI do TJBA, o "Confirmar" do cadastro da ação é clicado; no eproc, a seta do
+  assunto recebe o clique direto.
 - **1.9.6**: no cumprimento de sentença em autos apartados (TJRS), o endereço do réu que
   não está na petição também vem da petição inicial do processo de origem.
 - **1.9.5**: o programa volta a ler o texto dos PDFs (o endereço da inicial do processo de
