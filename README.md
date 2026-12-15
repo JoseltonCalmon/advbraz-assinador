@@ -86,6 +86,24 @@ direto ao provedor.
 
 ## Versões
 
+- **1.9.33**: o nome social na qualificação da parte: a petição com o nome social e o
+  nome civil entre parênteses vai ao PJe com o nome civil (o do CPF) e o nome social no
+  campo "Nome social?" do cadastro da pessoa.
+- **1.9.32**: o programa deixa de manter o site acordado: pergunta ao abrir, quando se
+  clica em Protocolar, a cada 15 s enquanto protocola e a cada 10 minutos parado.
+- **1.9.31**: no eproc do TJMG, o assunto pelo nome espera a árvore terminar de carregar.
+- **1.9.30**: no PJe do TJRN, o nome do CPF passa a ser lido também no campo novo da tela
+  da pessoa.
+- **1.9.29**: no eproc, o assunto que é pasta na árvore dá lugar ao item de dentro dela que
+  a petição também pede.
+- **1.9.28**: no TJMG, o processo já migrado ao eproc que ainda aparece no PJe é procurado
+  no eproc na mesma rodada.
+- **1.9.27**: o cadastro recuperado do PROJUDI do TJBA segue até o fim; a descrição dos
+  documentos vai sem acento.
+- **1.9.26**: o cadastro "Na Fila" do PROJUDI do TJBA: o programa espera o número por até
+  30 minutos e, no "Tentar de novo", recupera o cadastro em vez de começar outro.
+- **1.9.25**: no PROJUDI do TJBA, o CEP geral da cidade no endereço da parte usa a rua e o
+  bairro da petição.
 - **1.9.24**: protocolos de tribunais diferentes vão ao mesmo tempo (até 3; todo PJe numa
   fila só, por causa do PJeOffice); no mesmo tribunal, um por vez, na ordem. Traz também a
   mudança da 1.9.23, que não saiu à parte.
